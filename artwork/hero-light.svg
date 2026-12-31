@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="PSP Game Skills — self-improving AI skills for PlayStation Portable optimization and enhancement">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="55%" stop-color="#EEF2FF"/>
+      <stop offset="100%" stop-color="#FDF2F8"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0891B2"/>
+      <stop offset="52%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#DB2777"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="19.25" fill="none" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <g opacity="0.35" stroke="#CBD5E1" stroke-width="1">
+    <line x1="780" y1="40" x2="1160" y2="40"/>
+    <line x1="780" y1="88" x2="1160" y2="88"/>
+    <line x1="780" y1="136" x2="1160" y2="136"/>
+    <line x1="780" y1="184" x2="1160" y2="184"/>
+    <line x1="780" y1="232" x2="1160" y2="232"/>
+    <line x1="780" y1="280" x2="1160" y2="280"/>
+  </g>
+
+  <rect x="64" y="54" width="228" height="30" rx="15" fill="#ECFEFF" stroke="#0891B2" stroke-opacity="0.45"/>
+  <text x="178" y="74" text-anchor="middle" fill="#0E7490" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="700" letter-spacing="0.8">PSP · ARK-4 · PPSSPP</text>
+
+  <text x="64" y="148" fill="#0F172A" font-family="Inter,Segoe UI,system-ui,-apple-system,sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2">psp-game-skills</text>
+  <rect x="64" y="164" width="420" height="4" rx="2" fill="url(#accent)"/>
+
+  <text x="64" y="206" fill="#334155" font-family="Inter,Segoe UI,system-ui,-apple-system,sans-serif" font-size="20" font-weight="500">Self-improving engineering skills for PlayStation Portable</text>
+  <text x="64" y="236" fill="#64748B" font-family="Inter,Segoe UI,system-ui,-apple-system,sans-serif" font-size="17">64 MiB High-Memory · microSD Anti-Stutter · Hardware SSAA · 2x CLUT8 Textures</text>
+
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="700">
+    <rect x="64" y="260" width="166" height="28" rx="6" fill="#FFFFFF" stroke="#0891B2" stroke-opacity="0.45"/>
+    <text x="147" y="278" text-anchor="middle" fill="#0E7490">ALLEGREX 333 MHz</text>
+
+    <rect x="242" y="260" width="144" height="28" rx="6" fill="#FFFFFF" stroke="#7C3AED" stroke-opacity="0.45"/>
+    <text x="314" y="278" text-anchor="middle" fill="#6D28D9">2 MiB eDRAM</text>
+
+    <rect x="398" y="260" width="150" height="28" rx="6" fill="#FFFFFF" stroke="#DB2777" stroke-opacity="0.45"/>
+    <text x="473" y="278" text-anchor="middle" fill="#BE185D">EVIDENCE-GATED</text>
+  </g>
+
+  <g transform="translate(806,56)">
+    <rect x="0" y="0" width="330" height="96" rx="14" fill="#FFFFFF" stroke="#0891B2" stroke-opacity="0.65" stroke-width="1.5"/>
+    <circle cx="24" cy="28" r="6" fill="#0891B2"/>
+    <text x="40" y="33" fill="#0F172A" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700">psp-game-optimization</text>
+    <text x="20" y="60" fill="#475569" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="13">64 MiB P2 · SHT_PRXREL · 128 KiB I/O</text>
+    <text x="20" y="80" fill="#0E7490" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12">ISO9660 · NO_BUFFERING SHA-256</text>
+
+    <rect x="0" y="114" width="330" height="96" rx="14" fill="#FFFFFF" stroke="#DB2777" stroke-opacity="0.65" stroke-width="1.5"/>
+    <circle cx="24" cy="142" r="6" fill="#DB2777"/>
+    <text x="40" y="147" fill="#0F172A" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700">psp-game-enhancement</text>
+    <text x="20" y="174" fill="#475569" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="13">512x320 SSAA · TEXLEVEL -0.25 LOD</text>
+    <text x="20" y="194" fill="#BE185D" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12">16x8 Swizzle · 2x CLUT8 · XMB Art</text>
+  </g>
+</svg>

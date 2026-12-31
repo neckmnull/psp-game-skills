@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Evidence-only self-improvement loop: Read, Notice, Prove, Patch and Log with validate.py">
+  <rect width="1200" height="220" rx="18" fill="#0E1322" stroke="#2D3752" stroke-width="1.5"/>
+  <text x="44" y="38" fill="#94A3B8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="700" letter-spacing="1.2">EVIDENCE-GATED SELF-IMPROVEMENT LOOP</text>
+
+  <g font-family="Inter,Segoe UI,system-ui,-apple-system,sans-serif">
+    <rect x="44" y="60" width="250" height="122" rx="12" fill="#111C32" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1.5"/>
+    <text x="64" y="88" fill="#67E8F9" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="700">01 · READ</text>
+    <text x="64" y="116" fill="#F8FAFC" font-size="18" font-weight="700">LEARNINGS.md</text>
+    <text x="64" y="142" fill="#94A3B8" font-size="13">Load user preferences</text>
+    <text x="64" y="162" fill="#94A3B8" font-size="13">and open gaps (G-NNN)</text>
+
+    <path d="M 304 121 L 328 121" stroke="#64748B" stroke-width="2" stroke-linecap="round"/>
+    <polygon points="326,115 336,121 326,127" fill="#64748B"/>
+
+    <rect x="344" y="60" width="250" height="122" rx="12" fill="#171933" stroke="#818CF8" stroke-opacity="0.55" stroke-width="1.5"/>
+    <text x="364" y="88" fill="#A5B4FC" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="700">02 · NOTICE</text>
+    <text x="364" y="116" fill="#F8FAFC" font-size="18" font-weight="700">Detect Friction</text>
+    <text x="364" y="142" fill="#94A3B8" font-size="13">Crash, quirk, wrong opcode,</text>
+    <text x="364" y="162" fill="#94A3B8" font-size="13">CFW trap or user taste</text>
+
+    <path d="M 604 121 L 628 121" stroke="#64748B" stroke-width="2" stroke-linecap="round"/>
+    <polygon points="626,115 636,121 626,127" fill="#64748B"/>
+
+    <rect x="644" y="60" width="250" height="122" rx="12" fill="#1F1633" stroke="#C084FC" stroke-opacity="0.55" stroke-width="1.5"/>
+    <text x="664" y="88" fill="#D8B4FE" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="700">03 · PROVE</text>
+    <text x="664" y="116" fill="#F8FAFC" font-size="18" font-weight="700">Require Evidence</text>
+    <text x="664" y="142" fill="#94A3B8" font-size="13">verified-source / verified-test</text>
+    <text x="664" y="162" fill="#94A3B8" font-size="13">(inferred never becomes fixed)</text>
+
+    <path d="M 904 121 L 928 121" stroke="#64748B" stroke-width="2" stroke-linecap="round"/>
+    <polygon points="926,115 936,121 926,127" fill="#64748B"/>
+
+    <rect x="944" y="60" width="212" height="122" rx="12" fill="#231229" stroke="#F472B6" stroke-opacity="0.55" stroke-width="1.5"/>
+    <text x="964" y="88" fill="#F9A8D4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="700">04 · PATCH &amp; LOG</text>
+    <text x="964" y="116" fill="#F8FAFC" font-size="18" font-weight="700">validate.py</text>
+    <text x="964" y="142" fill="#94A3B8" font-size="13">Log L-NNN &amp; run</text>
+    <text x="964" y="162" fill="#F9A8D4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12">--sync-global</text>
+  </g>
+</svg>
